@@ -12,7 +12,8 @@ bac:gram+
 bac:gram.neg
 bac[gram=neg]
 bac.staphy.aure[mr and pvl]
-bac.staphy.aure:mr:pvl
+bac.staphy.aure:resist:tox.pvl
+bac.staphy:tox
 ```
 
 ## Description
