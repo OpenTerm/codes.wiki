@@ -2,7 +2,7 @@
 
 - multiple codes are separated by newlines or ```\```
 - the modular parts of a single code are separated by spaces ``` ``` 
-
+- each modular part is globally unique
 
 ## Examples
 
