@@ -16,6 +16,10 @@ bac.staphy.aure::resist::tox.pvl
 bac.staphy::tox
 ```
 
+## konkrete anwendungen (die aktuell nicht/kaum umsetzbar sind)
+
+
+
 ## Description
 - Aufbau: ```Keimname:Material:Methode```
 - zum Beispiel: ```Sta.aur:urin:cult```
