@@ -17,7 +17,7 @@ bac.staphy::tox
 ```
 
 ## konkrete anwendungen (die aktuell nicht/kaum umsetzbar sind)
-
+- kommentare (labor / mibi) aktuell nicht kodierbar (snomed / loinc)
 
 
 ## Description
