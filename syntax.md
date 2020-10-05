@@ -3,7 +3,7 @@
 - multiple codes are separated by newlines or ```\```
 - the modular parts of a single code are separated by spaces ``` ``` 
 - each modular part is globally unique
-- a ```.``` denominates a parent-child relationship (```strepto.pneu```)
+- a ```.``` denominates a parent-child relationship (```bac.strepto.pneu```)
 - a ```:``` symbolizes a filter that is a applied to the preceding concept (```bac:gram+```)
 
 ## Examples
