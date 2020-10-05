@@ -4,4 +4,4 @@ Welcome to the codes wiki!
 
 [[germs/bac.tsv]]  
 
-[bacteria](../../blob/20/germs/bac.tsv)
+[bacteria](../blob/20/germs/bac.tsv)
