@@ -16,9 +16,18 @@
 - Die zweite Säule kodiert das eingeschickte Material, in dem Erreger gesucht werden. 
 - die dritte Säule kodiert die Methode, mit der man die Erreger sucht. 
 - Klassischerweise kulturelle Anzucht oder PCR oder Antigennachweis. 
-- Auf diese Weise gegliederte Anforderungen bieten Flexiblität was queries angeht. Zum Beispiel könnte man so  Statistiken über Anforderungen erheben (also wie viele Abstrich auf MRSA, wie viele PCR-Anforderungen, wie viele Anforderungen auf Multiresistente Keime, die per Kultur gesucht werden, etc.
-Sta.aur(MR):swab:cul	Nase/Rachen Abstrich auf MRSA	klassischer Screening Abstrich mit folgender kultureller Anzucht, ohne PCR Schnelltest, das (MR) steht für Multiresistenz, im FAlle von Staphyoloccus aureus also MRSA
+
+
+Auf diese Weise gegliederte Anforderungen bieten Flexiblität was queries angeht. Zum Beispiel könnte man so  Statistiken über Anforderungen erheben (also wie viele Abstrich auf MRSA, wie viele PCR-Anforderungen, wie viele Anforderungen auf Multiresistente Keime, die per Kultur gesucht werden, etc.
+
+
+```Sta.aur(MR):swab:cul```: **Nase/Rachen Abstrich auf MRSA**   
+klassischer Screening Abstrich mit folgender kultureller Anzucht, ohne PCR Schnelltest, das (MR) steht für Multiresistenz, im FAlle von Staphyoloccus aureus also MRSA
+
+
 eubac:specimen:cul	Erreger und Resistenz	'eubac' als Kodierung für alle Bakterien!, klassischerweise gehören zu den Erregern auch Pilze, also ggf. neben eubac auch 'eufung'
+
+
 Ent.fae(MR):Ent.fac(MR):swab:cul	VRE	
 eugn(MR):swab:cul	multiresistente Erreger	
 eubac:eufung:swab:cul	Erreger und Resistenz Pilze	
