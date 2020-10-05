@@ -4,7 +4,7 @@
 - the modular parts of a single code are separated by spaces ``` ``` 
 - each modular part is globally unique
 - a ```.``` denominates a parent-child relationship (```bac.strepto.pneu```)
-- a ```:``` symbolizes a filter that is a applied to the preceding concept (```bac:gram+``` oder... ```bac:col.gram.neg```)
+- a ```:``` symbolizes a filter that is a applied to the preceding concept (```bac:gram+``` oder... ```bac:gram.neg```)
 
 ## Examples
 
