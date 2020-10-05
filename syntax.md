@@ -4,12 +4,18 @@
 - the modular parts of a single code are separated by spaces ``` ``` 
 - each modular part is globally unique
 - a ```.``` denominates a parent-child relationship (```bac.strepto.pneu```)
-- a ```:``` symbolizes a filter that is a applied to the preceding concept (```bac:gram+``` oder... ```bac:gram.neg``` oder xpath-style ```bac[gram=neg]```)
+- a ```:``` symbolizes a filter that is a applied to the preceding concept (```bac:gram+```)
 
-## Examples
+## playground
+```
+bac:gram+
+bac:gram.neg
+bac[gram=neg]
+bac.staphy.aure[mr and pvl]
+bac.staphy.aure:mr:pvl
+```
 
-
-
+## Description
 - Aufbau: ```Keimname:Material:Methode```
 - zum Beispiel: ```Sta.aur:urin:cult```
 - Mikrobiologische Anforderungen suchen eigentlich immer nach Erregern auf bestimmten Materialien (zum Beispiel Blutkultur, Urin, Abstrich etc.). 
@@ -22,7 +28,7 @@
 
 Auf diese Weise gegliederte Anforderungen bieten Flexiblität was queries angeht. Zum Beispiel könnte man so  Statistiken über Anforderungen erheben (also wie viele Abstrich auf MRSA, wie viele PCR-Anforderungen, wie viele Anforderungen auf Multiresistente Keime, die per Kultur gesucht werden, etc.
 
-
+## Examples
 ```Sta.aur(MR):swab:cul```: **Nase/Rachen Abstrich auf MRSA**   
 klassischer Screening Abstrich mit folgender kultureller Anzucht, ohne PCR Schnelltest, das (MR) steht für Multiresistenz, im FAlle von Staphyoloccus aureus also MRSA
 
